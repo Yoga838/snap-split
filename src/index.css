@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ink: #111111; }
+html, body { background: #fff7e8; }
+body { font-family: 'Nunito', system-ui, sans-serif; color: #111111; -webkit-tap-highlight-color: transparent; }
+
+.brutal { border: 3px solid #111111; box-shadow: 4px 4px 0 0 #111111; }
+.brutal-sm { border: 2px solid #111111; box-shadow: 2px 2px 0 0 #111111; }
+.brutal-btn { border: 3px solid #111111; box-shadow: 4px 4px 0 0 #111111; transition: transform .08s ease, box-shadow .08s ease; }
+.brutal-btn:active { transform: translate(2px,2px); box-shadow: 2px 2px 0 0 #111111; }
+.brutal-btn:disabled { opacity: .45; box-shadow: none; transform: none; }
+input[type='number']::-webkit-outer-spin-button, input[type='number']::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+input[type='number'] { -moz-appearance: textfield; appearance: textfield; }

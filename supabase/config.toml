@@ -1,0 +1,26 @@
+project_id = "snapsplit"
+
+[api]
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[auth]
+enable_signup = true
+anonymous = true
+
+[functions.create-share-token]
+verify_jwt = true
+
+[functions.get-shared-session]
+# Public guest endpoint: validates the share token itself, no JWT required.
+verify_jwt = false
+
+[functions.revoke-share-token]
+verify_jwt = true
